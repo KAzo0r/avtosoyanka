@@ -1,0 +1,1 @@
+const {pool}=require('./db');(async()=>{try{console.log('SELECT * FROM sessiyalar;');console.table((await pool.query('SELECT * FROM sessiyalar ORDER BY id DESC LIMIT 100')).rows)}finally{await pool.end()}})().catch(e=>{console.error(e.message);process.exitCode=1});

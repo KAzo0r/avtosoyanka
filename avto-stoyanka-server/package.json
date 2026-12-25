@@ -1,0 +1,13 @@
+{
+  "name": "avto-stoyanka-server",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "db": "node init-db.js",
+    "sql": "node sql.js"
+  },
+  "dependencies": {
+    "pg": "^8.16.3"
+  }
+}
